@@ -1,4 +1,4 @@
-## # 1. Start / Welcome Screen
+##  1. Start / Welcome Screen
 
 Greeting text in multiple languages.
 
